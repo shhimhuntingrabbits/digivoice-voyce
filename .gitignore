@@ -1,0 +1,30 @@
+# Elektron's firmware, original or modified, is never committed. Bring your own OS file.
+*.syx
+*.bin
+firmware/**
+!firmware/
+!firmware/stock/
+!firmware/stock/.gitkeep
+!firmware/builds/
+!firmware/builds/.gitkeep
+
+# Other people's projects are cloned here by you; see docs/building.md
+external/
+tools/selache_build/
+tools/pyvenv_digikit/
+
+# Made by the build and the checks
+engine/voyce/chip/
+engine/voyce/fw/
+engine/voyce/build/
+engine/voyce/checks/*
+!engine/voyce/checks/.gitkeep
+engine/voyce/work/*
+!engine/voyce/work/.gitkeep
+tools/vox_cf/voyce_store/
+tools/vox_cf/dsp_*/
+tools/vox_cf/eng_*/
+tools/vox_cf/code_*/
+tools/vy_emu/target/
+__pycache__/
+*.py[cod]

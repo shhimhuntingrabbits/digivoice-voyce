@@ -1,0 +1,5 @@
+"""The syllable lists of docs/voice_synth_plan_261219.md, shared by the scripts of this folder."""
+SCAT = "BAP DAP BOP BOOP DOOT DOOWAH BA DA DOO BOO BEE DEE DAY DOH DWEE DWAH YAH WAH WEE WOW HEY LA NO MEE AH OOH SHOO SKEE".split()
+BASS = "DOOM BOM DOOT BOP DOO DOH BOO BOH OH OOH BA DA MOH".split()
+CH = "AH OOH OH EH EE MAH MOO MEE MOH LA LOO LEE NO NOO WAH DOO".split()
+CL = "AH OOH OH EH EE YAH WAH WEE WOW MAH MEE MOO LA NO DOO BA".split()

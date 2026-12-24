@@ -1,0 +1,513 @@
+Bank,SYL,Display,Sung as,Phonemes (neutral IPA),Stress,Note,Difficulty (est.)
+01 CHOR,1,AH,ah,a,S,,Low
+01 CHOR,2,OOH,ooh,u,S,,Low
+01 CHOR,3,OH,oh,o,S,pure o,Low
+01 CHOR,4,EE,ee,i,S,,Low
+01 CHOR,5,EH,eh,e,S,pure e,Low
+01 CHOR,6,AW,aw,ɔ,S,,Low
+01 CHOR,7,UH,uh,ʌ,S,,Low
+01 CHOR,8,MAH,mah,ma,S,,Low
+01 CHOR,9,MOO,moo,mu,S,,Low
+01 CHOR,10,MEE,mee,mi,S,,Low
+01 CHOR,11,MOH,moh,mo,S,,Low
+01 CHOR,12,LA,la,la,S,,Low
+01 CHOR,13,LOO,loo,lu,S,,Low
+01 CHOR,14,LO,lo,lo,S,,Low
+01 CHOR,15,LEE,lee,li,S,,Low
+01 CHOR,16,NAH,nah,na,S,,Low
+01 CHOR,17,NOO,noo,nu,S,,Low
+01 CHOR,18,NOH,noh,no,S,,Low
+01 CHOR,19,VAH,vah,va,S,,Medium
+01 CHOR,20,VOO,voo,vu,S,,Medium
+01 CHOR,21,HAH,hah,ha,S,breathy onset,Low
+01 CHOR,22,HOO,hoo,hu,S,breathy onset,Low
+01 CHOR,23,YAH,yah,ja,S,,Low
+01 CHOR,24,YOO,yoo,ju,S,,Low
+01 CHOR,25,WOH,woh,wo,S,,Low
+01 CHOR,26,DOO,doo,du,S,soft d,Medium
+01 CHOR,27,AOO,ah-ooh,a . u,SS,vowel glide; GLID sets speed,Low
+01 CHOR,28,OOA,ooh-ah,u . a,SS,vowel glide,Low
+01 CHOR,29,EEA,ee-ah,i . a,SS,vowel glide,Low
+01 CHOR,30,AEE,ah-ee,a . i,SS,vowel glide,Low
+01 CHOR,31,OEE,oh-ee,o . i,SS,vowel glide,Low
+01 CHOR,32,AHM,ah-mm,am,S,closes to a hum,Low
+02 LATN,1,KY,ky,ki,S,Kyrie 1/3,Medium
+02 LATN,2,RI,ri,ri,U,Kyrie 2/3,Low
+02 LATN,3,E,e,e,U,Kyrie 3/3,Low
+02 LATN,4,E,e,e,U,eleison 1/4,Low
+02 LATN,5,LE,le,le,S,eleison 2/4,Low
+02 LATN,6,I,i,i,U,eleison 3/4,Low
+02 LATN,7,SON,son,son,U,eleison 4/4,Medium
+02 LATN,8,KRI,chri,kri,S,Christe 1/2,Medium
+02 LATN,9,STE,ste,ste,U,Christe 2/2,High
+02 LATN,10,GLO,glo,glo,S,Gloria 1/3,Medium
+02 LATN,11,RI,ri,ri,U,Gloria 2/3,Low
+02 LATN,12,A,a,a,U,Gloria 3/3,Low
+02 LATN,13,A,a,a,U,Amen 1/2,Low
+02 LATN,14,MEN,men,men,S,Amen 2/2,Low
+02 LATN,15,AL,al,al,U,Alleluia 1/4,Low
+02 LATN,16,LE,le,le,U,Alleluia 2/4,Low
+02 LATN,17,LU,lu,lu,S,Alleluia 3/4,Low
+02 LATN,18,YA,ia,ja,U,Alleluia 4/4,Low
+02 LATN,19,SANC,sanc,saŋk,S,Sanctus 1/2,Medium
+02 LATN,20,TUS,tus,tus,U,Sanctus 2/2,Medium
+02 LATN,21,DO,do,do,S,Domine 1/3,Medium
+02 LATN,22,MI,mi,mi,U,Domine 2/3,Low
+02 LATN,23,NE,ne,ne,U,Domine 3/3,Low
+02 LATN,24,A,a,a,S,Ave 1/2,Low
+02 LATN,25,VE,ve,ve,U,Ave 2/2,Medium
+02 LATN,26,MA,ma,ma,U,Maria 1/3,Low
+02 LATN,27,RI,ri,ri,S,Maria 2/3,Low
+02 LATN,28,A,a,a,U,Maria 3/3,Low
+02 LATN,29,PA,pa,pa,S,pacem 1/2,Medium
+02 LATN,30,CHEM,cem,tʃem,U,pacem 2/2,Medium
+02 LATN,31,LUX,lux,luks,S,lux (light),High
+02 LATN,32,PAX,pax,paks,S,pax (peace),High
+03 RUSS,1,GOS,gos,gos,S,Gospodi 1/3 (Lord),Medium
+03 RUSS,2,PO,po,po,U,Gospodi 2/3,Medium
+03 RUSS,3,DI,di,dʲi,U,Gospodi 3/3,Medium
+03 RUSS,4,PO,po,po,U,pomilui 1/3 (have mercy),Medium
+03 RUSS,5,MI,mi,mʲi,U,pomilui 2/3,Low
+03 RUSS,6,LUI,lui,luj,S,pomilui 3/3,Low
+03 RUSS,7,SLA,sla,sla,S,Slava 1/2 (glory),Medium
+03 RUSS,8,VA,va,va,U,Slava 2/2,Medium
+03 RUSS,9,A,a,a,U,Amin' 1/2,Low
+03 RUSS,10,MIN,min',mʲinʲ,S,Amin' 2/2,Low
+03 RUSS,11,AL,al,al,U,Alliluiya 1/5,Low
+03 RUSS,12,LI,li,lʲi,U,Alliluiya 2/5,Low
+03 RUSS,13,LU,lu,lu,S,Alliluiya 3/5,Low
+03 RUSS,14,I,i,i,U,Alliluiya 4/5,Low
+03 RUSS,15,YA,ya,ja,U,Alliluiya 5/5,Low
+03 RUSS,16,SVYA,svya,svʲa,S,Svyatyi 1/2 (holy),Medium
+03 RUSS,17,TYI,tyi,tɨj,U,Svyatyi 2/2,Medium
+03 RUSS,18,BO,bo,bo,S,Bozhe 1/2 (God),Medium
+03 RUSS,19,ZHE,zhe,ʒe,U,Bozhe 2/2,Medium
+03 RUSS,20,KREP,krep,krʲep,S,Krepkii 1/2 (mighty),Medium
+03 RUSS,21,KII,kii,kʲij,U,Krepkii 2/2,Medium
+03 RUSS,22,BES,bes,bʲes,U,Bezsmertnyi 1/3 (immortal),Medium
+03 RUSS,23,SMRT,smert,smʲert,S,Bezsmertnyi 2/3,Medium
+03 RUSS,24,NYI,nyi,nɨj,U,Bezsmertnyi 3/3,Low
+03 RUSS,25,NAS,nas,nas,S,nas (us),Medium
+03 RUSS,26,MIR,mir,mʲir,S,Mir vsem 1/2 (peace),Low
+03 RUSS,27,VSEM,vsem,vsʲem,S,Mir vsem 2/2 (to all),Medium
+03 RUSS,28,SPA,spa,spa,U,Spasi 1/2 (save),High
+03 RUSS,29,SI,si,sʲi,S,Spasi 2/2,Medium
+03 RUSS,30,RA,ra,ra,S,Raduisya 1/3 (rejoice),Low
+03 RUSS,31,DUI,dui,duj,U,Raduisya 2/3,Medium
+03 RUSS,32,SYA,sya,sʲa,U,Raduisya 3/3,Medium
+04 SOLF,1,DO,do,do,S,solfège do,Medium
+04 SOLF,2,DI,di,di,S,raised do,Medium
+04 SOLF,3,RA,ra,ra,S,lowered re,Low
+04 SOLF,4,RE,re,re,S,re (also sargam 2/7),Low
+04 SOLF,5,RI,ri,ri,S,raised re,Low
+04 SOLF,6,ME,me,me,S,lowered mi,Low
+04 SOLF,7,MI,mi,mi,S,mi,Low
+04 SOLF,8,FA,fa,fa,S,fa,Medium
+04 SOLF,9,FI,fi,fi,S,raised fa,Medium
+04 SOLF,10,SE,se,se,S,lowered sol,Medium
+04 SOLF,11,SOL,sol,sol,S,sol,Medium
+04 SOLF,12,SI,si,si,S,raised sol; also FR/IT name for ti,Medium
+04 SOLF,13,LE,le,le,S,lowered la,Low
+04 SOLF,14,LA,la,la,S,la,Low
+04 SOLF,15,LI,li,li,S,raised la,Low
+04 SOLF,16,TE,te,te,S,lowered ti,Medium
+04 SOLF,17,TI,ti,ti,S,ti,Medium
+04 SOLF,18,UT,ut,ut,S,medieval name for do,Medium
+04 SOLF,19,SA,sa,sa,S,sargam 1/7,Medium
+04 SOLF,20,GA,ga,ga,S,sargam 3/7,Medium
+04 SOLF,21,MA,ma,ma,S,sargam 4/7,Low
+04 SOLF,22,PA,pa,pa,S,sargam 5/7,Medium
+04 SOLF,23,DHA,dha,dʱa,S,sargam 6/7; breathy d,Medium
+04 SOLF,24,NI,ni,ni,S,sargam 7/7,Low
+04 SOLF,25,VU,vu,vu,S,Byzantine (pa vu ga di ke zo ni),Medium
+04 SOLF,26,KE,ke,ke,S,Byzantine,Medium
+04 SOLF,27,ZO,zo,zo,S,Byzantine,Medium
+04 SOLF,28,TA,ta,ta,S,Takadimi rhythm counting,Medium
+04 SOLF,29,KA,ka,ka,S,Takadimi rhythm counting,Medium
+04 SOLF,30,KI,ki,ki,S,Konnakol rhythm syllable,Medium
+04 SOLF,31,JO,jo,dʒo,S,Konnakol rhythm syllable,Medium
+04 SOLF,32,NU,nu,nu,S,Konnakol rhythm syllable,Low
+05 POP,1,OOH,ooh,u,S,,Low
+05 POP,2,AAH,aah,a,S,,Low
+05 POP,3,OH,oh,o,S,,Low
+05 POP,4,WAH,wah,wa,S,,Low
+05 POP,5,WOO,woo,wu,S,,Low
+05 POP,6,WOAH,whoa,wo,S,,Low
+05 POP,7,YEAH,yeah,jɛa,S,eh glides to ah,Low
+05 POP,8,YEH,yeh,jɛ,S,short yeah,Low
+05 POP,9,HEY,hey,he,S,,Low
+05 POP,10,HO,ho,ho,S,,Low
+05 POP,11,NA,na,na,S,,Low
+05 POP,12,NANA,na-na,na . na,SU,,Low
+05 POP,13,LA,la,la,S,,Low
+05 POP,14,SHA,sha,ʃa,S,,Medium
+05 POP,15,SHLA,sha-la,ʃa . la,SU,,Medium
+05 POP,16,DA,da,da,S,,Medium
+05 POP,17,DADA,da-da,da . da,SU,,Medium
+05 POP,18,BA,ba,ba,S,,Medium
+05 POP,19,AYE,aye,aɪ,S,,Low
+05 POP,20,OW,ow,aʊ,S,,Low
+05 POP,21,UH,uh,ʌ,S,,Low
+05 POP,22,HUH,huh,hʌ,S,,Low
+05 POP,23,YO,yo,jo,S,,Low
+05 POP,24,OOWA,ooh-wah,u . wa,SS,,Low
+05 POP,25,OHOH,oh-oh,ʔo . ʔo,SS,glottal stops,Medium
+05 POP,26,BABY,baby,be . bi,SU,,Medium
+05 POP,27,OYEA,oh yeah,o . jɛa,SS,,Low
+05 POP,28,ALRT,alright,ɔl . raɪt,US,,Medium
+05 POP,29,CMON,c'mon,kʌ . man,US,,Medium
+05 POP,30,AHA,ah-ha,a . ha,US,,Low
+05 POP,31,UHUH,uh-huh,ʌ . hʌ,US,,Low
+05 POP,32,HYHO,hey-ho,he . ho,SS,,Low
+06 DWOP,1,DOO,doo,du,S,,Medium
+06 DWOP,2,WOP,wop,wɔp,S,,Medium
+06 DWOP,3,DUWP,doo-wop,du . wɔp,SS,,Medium
+06 DWOP,4,BOM,bom,bɔm,S,bass,Medium
+06 DWOP,5,BUM,bum,bʌm,S,bass,Medium
+06 DWOP,6,DUM,dum,dʌm,S,bass,Medium
+06 DWOP,7,DIP,dip,dɪp,S,,Medium
+06 DWOP,8,SHBM,sh-boom,ʃə . bum,US,,Medium
+06 DWOP,9,WAOO,wah-oo,wa . u,SS,,Low
+06 DWOP,10,WIOO,wee-oo,wi . u,SS,,Low
+06 DWOP,11,DING,ding,dɪŋ,S,,Medium
+06 DWOP,12,DONG,dong,dɔŋ,S,,Medium
+06 DWOP,13,BOMP,bomp,bɔmp,S,,Medium
+06 DWOP,14,BAH,bah,ba,S,,Medium
+06 DWOP,15,DOBI,doo-bee,du . bi,SU,,Medium
+06 DWOP,16,SHOO,shoo,ʃu,S,,Medium
+06 DWOP,17,SHBP,shoo-bop,ʃu . bɔp,SS,,Medium
+06 DWOP,18,RAMA,rama,ra . ma,SU,,Low
+06 DWOP,19,LAMA,lama,la . ma,SU,,Low
+06 DWOP,20,DUDU,doo-doo,du . du,SS,,Medium
+06 DWOP,21,BOW,bow,baʊ,S,,Medium
+06 DWOP,22,DUN,dun,dʌn,S,bass,Medium
+06 DWOP,23,DAH,dah,da,S,,Medium
+06 DWOP,24,DIT,dit,dɪt,S,,Medium
+06 DWOP,25,DOOT,doot,dut,S,,Medium
+06 DWOP,26,OWAH,ooh-wah,u . wa,SS,,Low
+06 DWOP,27,BOOM,boom,bum,S,bass,Medium
+06 DWOP,28,BAM,bam,bæm,S,,Medium
+06 DWOP,29,DADU,da-doo,da . du,SS,,Medium
+06 DWOP,30,SHNA,sha-na,ʃa . na,SU,,Medium
+06 DWOP,31,YIP,yip,jɪp,S,,Medium
+06 DWOP,32,DUWA,doo-wah,du . wa,SS,,Medium
+07 SCAT,1,DOO,doo,du,S,,Medium
+07 SCAT,2,BA,ba,ba,S,,Medium
+07 SCAT,3,DAT,dat,dæt,S,,Medium
+07 SCAT,4,BOP,bop,bɔp,S,,Medium
+07 SCAT,5,SHOO,shoo,ʃu,S,,Medium
+07 SCAT,6,BEE,bee,bi,S,,Medium
+07 SCAT,7,DWEE,dwee,dwi,S,,Medium
+07 SCAT,8,YA,ya,ja,S,,Low
+07 SCAT,9,BOO,boo,bu,S,,Medium
+07 SCAT,10,DUBA,doo-ba,du . ba,SU,,Medium
+07 SCAT,11,SKEE,skee,ski,S,,High
+07 SCAT,12,DEE,dee,di,S,,Medium
+07 SCAT,13,DOW,dow,daʊ,S,,Medium
+07 SCAT,14,BEH,beh,bɛ,S,,Medium
+07 SCAT,15,DAH,dah,da,S,,Medium
+07 SCAT,16,ZA,za,za,S,,Medium
+07 SCAT,17,ZEE,zee,zi,S,,Medium
+07 SCAT,18,BLEE,blee,bli,S,,Medium
+07 SCAT,19,DOOT,doot,dut,S,,Medium
+07 SCAT,20,DIT,dit,dɪt,S,,Medium
+07 SCAT,21,BWEE,bwee,bwi,S,,Medium
+07 SCAT,22,SHA,sha,ʃa,S,,Medium
+07 SCAT,23,BADA,ba-da,ba . da,SU,,Medium
+07 SCAT,24,DIDL,diddle,dɪ . dəl,SU,,Medium
+07 SCAT,25,BEBP,bebop,bi . bɔp,SS,,Medium
+07 SCAT,26,DUBE,doo-be,du . bi,SU,,Medium
+07 SCAT,27,SKBD,skee-ba-dop,ski . ba . dɔp,SUS,,High
+07 SCAT,28,SHBD,shoo-bee-doo,ʃu . bi . du,SUS,,Medium
+07 SCAT,29,OOBP,oo-bop,u . bɔp,US,,Medium
+07 SCAT,30,DOP,dop,dɔp,S,,Medium
+07 SCAT,31,DWAH,dwah,dwa,S,,Medium
+07 SCAT,32,BDOW,ba-dow,ba . daʊ,US,,Medium
+08 HUMS,1,MMM,mmm,m,S,,Low
+08 HUMS,2,NNN,nnn,n,S,,Low
+08 HUMS,3,NG,ng,ŋ,S,,Low
+08 HUMS,4,HM,hm,hm,S,,Low
+08 HUMS,5,HUM,hum,hʌm,S,,Low
+08 HUMS,6,MMAH,mm-ah,m . a,SS,hum opens to vowel,Low
+08 HUMS,7,MMOO,mm-ooh,m . u,SS,hum opens to vowel,Low
+08 HUMS,8,MMOH,mm-oh,m . o,SS,hum opens to vowel,Low
+08 HUMS,9,MMEE,mm-ee,m . i,SS,hum opens to vowel,Low
+08 HUMS,10,MMEH,mm-eh,m . ɛ,SS,hum opens to vowel,Low
+08 HUMS,11,NNAH,nn-ah,n . a,SS,hum opens to vowel,Low
+08 HUMS,12,NNOO,nn-ooh,n . u,SS,hum opens to vowel,Low
+08 HUMS,13,NGAH,ng-ah,ŋ . a,SS,hum opens to vowel,Low
+08 HUMS,14,AHM,ahm,am,S,vowel closes to hum,Low
+08 HUMS,15,OHM,ohm,om,S,vowel closes to hum,Low
+08 HUMS,16,OOM,oom,um,S,vowel closes to hum,Low
+08 HUMS,17,EEM,eem,im,S,vowel closes to hum,Low
+08 HUMS,18,AHN,ahn,an,S,vowel closes to hum,Low
+08 HUMS,19,OON,oon,un,S,vowel closes to hum,Low
+08 HUMS,20,ANG,ahng,aŋ,S,vowel closes to hum,Low
+08 HUMS,21,ONG,ong,ɔŋ,S,vowel closes to hum,Low
+08 HUMS,22,AUM,a-u-m,a . u . m,SSS,Om / Aum,Low
+08 HUMS,23,MHM,mm-hmm,m . hm,US,yes,Low
+08 HUMS,24,M-M,mm-mm,m . ʔm,SU,no,Medium
+08 HUMS,25,UHM,uhm,ʌm,S,,Low
+08 HUMS,26,VVV,vvv,v,S,voiced buzz,Medium
+08 HUMS,27,ZZZ,zzz,z,S,voiced buzz,Medium
+08 HUMS,28,ZHZH,zhzh,ʒ,S,voiced buzz,Medium
+08 HUMS,29,RRR,rrr,r,S,"rolled or not, per LANG",Low
+08 HUMS,30,LLL,lll,l,S,,Low
+08 HUMS,31,BRR,brr,ʙ,S,lip trill,Medium
+08 HUMS,32,NYAH,nyah,ɲa,S,palatal n,Low
+09 TALK,1,I,I,aɪ,S,,Low
+09 TALK,2,YOU,you,ju,S,,Low
+09 TALK,3,WE,we,wi,S,,Low
+09 TALK,4,ME,me,mi,S,,Low
+09 TALK,5,MY,my,maɪ,S,,Low
+09 TALK,6,THE,the,ðə,U,,Medium
+09 TALK,7,A,a,ə,U,,Low
+09 TALK,8,AND,and,ænd,U,,Medium
+09 TALK,9,TO,to,tu,U,,Medium
+09 TALK,10,IN,in,ɪn,U,,Low
+09 TALK,11,IS,is,ɪz,U,,Medium
+09 TALK,12,IT,it,ɪt,U,,Medium
+09 TALK,13,NOT,not,nat,S,,Medium
+09 TALK,14,NO,no,no,S,,Low
+09 TALK,15,YES,yes,jɛs,S,,Medium
+09 TALK,16,GO,go,go,S,,Medium
+09 TALK,17,COME,come,kʌm,S,,Medium
+09 TALK,18,SEE,see,si,S,,Medium
+09 TALK,19,SAY,say,se,S,,Medium
+09 TALK,20,FEEL,feel,fil,S,,Medium
+09 TALK,21,NEED,need,nid,S,,Medium
+09 TALK,22,WANT,want,want,S,,Medium
+09 TALK,23,GET,get,gɛt,S,,Medium
+09 TALK,24,TAKE,take,tek,S,,Medium
+09 TALK,25,MAKE,make,mek,S,,Medium
+09 TALK,26,LOVE,love,lʌv,S,,Medium
+09 TALK,27,STAY,stay,ste,S,,High
+09 TALK,28,RUN,run,rʌn,S,,Low
+09 TALK,29,HOLD,hold,hold,S,,Medium
+09 TALK,30,LET,let,lɛt,S,,Medium
+09 TALK,31,BE,be,bi,S,,Medium
+09 TALK,32,ARE,are,ar,U,,Low
+10 WORD,1,NOW,now,naʊ,S,,Low
+10 WORD,2,HERE,here,hir,S,,Low
+10 WORD,3,THER,there,ðɛr,S,,Medium
+10 WORD,4,TIME,time,taɪm,S,,Medium
+10 WORD,5,DAY,day,de,S,,Medium
+10 WORD,6,NITE,night,naɪt,S,,Medium
+10 WORD,7,LITE,light,laɪt,S,,Medium
+10 WORD,8,HOME,home,hom,S,,Low
+10 WORD,9,HART,heart,hart,S,,Medium
+10 WORD,10,SOUL,soul,sol,S,,Medium
+10 WORD,11,FIRE,fire,faɪr,S,,Medium
+10 WORD,12,RAIN,rain,ren,S,,Low
+10 WORD,13,SUN,sun,sʌn,S,,Medium
+10 WORD,14,MOON,moon,mun,S,,Low
+10 WORD,15,STAR,star,star,S,,High
+10 WORD,16,SKY,sky,skaɪ,S,,High
+10 WORD,17,DREM,dream,drim,S,,Medium
+10 WORD,18,MIND,mind,maɪnd,S,,Medium
+10 WORD,19,FREE,free,fri,S,,Medium
+10 WORD,20,HIGH,high,haɪ,S,,Low
+10 WORD,21,LOW,low,lo,S,,Low
+10 WORD,22,SLOW,slow,slo,S,,Medium
+10 WORD,23,FAST,fast,fæst,S,,High
+10 WORD,24,DEEP,deep,dip,S,,Medium
+10 WORD,25,GOLD,gold,gold,S,,Medium
+10 WORD,26,BLUE,blue,blu,S,,Medium
+10 WORD,27,RED,red,rɛd,S,,Medium
+10 WORD,28,OUT,out,aʊt,S,,Medium
+10 WORD,29,UP,up,ʌp,S,,Medium
+10 WORD,30,DOWN,down,daʊn,S,,Medium
+10 WORD,31,ON,on,an,S,,Low
+10 WORD,32,OFF,off,ɔf,S,,Medium
+11 FREN,1,OUI,oui,wi,S,yes,Low
+11 FREN,2,NON,non,nɔ̃,S,no,High
+11 FREN,3,TU,tu,ty,S,you,Medium
+11 FREN,4,MOI,moi,mwa,S,me,Low
+11 FREN,5,TOI,toi,twa,S,you,Medium
+11 FREN,6,JE,je,ʒə,U,I,Medium
+11 FREN,7,LE,le,lə,U,the,Low
+11 FREN,8,LA,la,la,U,the,Low
+11 FREN,9,ET,et,e,U,and,Low
+11 FREN,10,BIEN,bien,bjɛ̃,S,well,High
+11 FREN,11,ON,on,ɔ̃,U,we / one,High
+11 FREN,12,EN,en,ɑ̃,U,in,High
+11 FREN,13,UN,un,œ̃,U,a / one,High
+11 FREN,14,PEU,peu,pø,S,little,Medium
+11 FREN,15,COEU,cœur,kœr,S,heart,Medium
+11 FREN,16,FEU,feu,fø,S,fire,Medium
+11 FREN,17,NUIT,nuit,nɥi,S,night,Low
+11 FREN,18,REVE,rêve,rɛv,S,dream,Medium
+11 FREN,19,VIE,vie,vi,S,life,Medium
+11 FREN,20,BEAU,beau,bo,S,beautiful,Medium
+11 FREN,21,TEMP,temps,tɑ̃,S,time,High
+11 FREN,22,VIN,vin,vɛ̃,S,wine,High
+11 FREN,23,A,a,a,U,amour 1/2,Low
+11 FREN,24,MOUR,mour,mur,S,amour 2/2 (love),Low
+11 FREN,25,CIEL,ciel,sjɛl,S,sky,Medium
+11 FREN,26,MER,mer,mɛr,S,sea,Low
+11 FREN,27,LUNE,lune,lyn,S,moon,Low
+11 FREN,28,BLEU,bleu,blø,S,blue,Medium
+11 FREN,29,TOU,tou,tu,U,toujours 1/2,Medium
+11 FREN,30,JOUR,jours,ʒur,S,toujours 2/2 (always),Medium
+11 FREN,31,BON,bon,bɔ̃,U,bonsoir 1/2,High
+11 FREN,32,SOIR,soir,swar,S,bonsoir 2/2 (good evening),Medium
+12 BEAT,1,KICK,b (kick),p,S,lip-burst kick,Medium
+12 BEAT,2,BM,bm,bm,S,tonal kick,Medium
+12 BEAT,3,DM,dm,dm,S,deep kick,Medium
+12 BEAT,4,T,t,t,S,closed hat,Medium
+12 BEAT,5,TS,ts,ts,S,hat,Medium
+12 BEAT,6,TSS,tsss,tsː,S,open hat,Medium
+12 BEAT,7,PF,pf,pf,S,snare,High
+12 BEAT,8,K,k,k,S,rim / click,Medium
+12 BEAT,9,KH,kh,kx,S,throat snare,High
+12 BEAT,10,CH,ch,tʃ,S,shaker hat,Medium
+12 BEAT,11,SH,sh,ʃ,S,shaker,Medium
+12 BEAT,12,S,s,s,S,shaker,Medium
+12 BEAT,13,F,f,f,S,breath noise,Medium
+12 BEAT,14,KA,ka,ka,S,tonal hit,Medium
+12 BEAT,15,TA,ta,ta,S,tonal hit,Medium
+12 BEAT,16,TK,tk,tk,S,fast hat pair,High
+12 BEAT,17,TKTK,tk-tk,tk . tk,SS,hat roll,High
+12 BEAT,18,BTS,b-ts,p . ts,SS,kick + hat,Medium
+12 BEAT,19,PSH,psh,pʃ,S,snare,High
+12 BEAT,20,KSH,ksh,kʃ,S,snare,High
+12 BEAT,21,CHK,chk,tʃk,S,choke,High
+12 BEAT,22,HUH,huh,hʌ,S,breathy hit,Low
+12 BEAT,23,HA,ha!,ha,S,shout,Low
+12 BEAT,24,HEY,hey!,he,S,shout,Low
+12 BEAT,25,UH,uh!,ʔʌ,S,grunt,Medium
+12 BEAT,26,TOK,tok,tɔk,S,woodblock,Medium
+12 BEAT,27,TIK,tik,tɪk,S,rim,Medium
+12 BEAT,28,POK,pok,pɔk,S,high tom,Medium
+12 BEAT,29,DOM,dom,dɔm,S,low tom,Medium
+12 BEAT,30,TUM,tum,tum,S,mid tom,Medium
+12 BEAT,31,TEK,tek,tɛk,S,clap-ish,Medium
+12 BEAT,32,WUB,wub,wʌb,S,bass wobble,Medium
+13 AIR,1,HHH,hhh,h,S,exhale,Low
+13 AIR,2,HUH,huh,hʌ,S,short breath,Low
+13 AIR,3,HA,ha,ha,S,breath laugh,Low
+13 AIR,4,HEH,heh,hɛ,S,,Low
+13 AIR,5,HOO,hoo,hu,S,blown breath,Low
+13 AIR,6,HEE,hee,hi,S,thin breath,Low
+13 AIR,7,HOH,hoh,ho,S,,Low
+13 AIR,8,SSS,sss,s,S,,Medium
+13 AIR,9,SHH,shh,ʃ,S,hush,Medium
+13 AIR,10,FFF,fff,f,S,,Medium
+13 AIR,11,THH,thh,θ,S,,Medium
+13 AIR,12,KHH,khh,x,S,as in Bach,Medium
+13 AIR,13,PFFT,pfft,pft,S,dismissive,High
+13 AIR,14,TSK,tsk,tsk,S,tut (click approximated),High
+13 AIR,15,SIGH,sigh,hʌː,S,long falling breath,Low
+13 AIR,16,GASP,gasp,ʔhʌ,S,sharp intake (approximated),Medium
+13 AIR,17,OOF,oof,ʔuf,S,,Medium
+13 AIR,18,UGH,ugh,ʔʌx,S,,Medium
+13 AIR,19,HMPH,hmph,hmf,S,,High
+13 AIR,20,PHEW,phew,fju,S,,Medium
+13 AIR,21,AHH,ah!,ʔa,S,startled,Medium
+13 AIR,22,OH,oh!,ʔo,S,surprise,Medium
+13 AIR,23,OOH,ooh!,ʔu,S,impressed,Medium
+13 AIR,24,HAHA,ha-ha,ha . ha,SS,laugh,Low
+13 AIR,25,HEHE,he-he,hɛ . hɛ,SS,giggle,Low
+13 AIR,26,HOHO,ho-ho,ho . ho,SS,deep laugh,Low
+13 AIR,27,WUSH,whoosh,wuʃ,S,,Medium
+13 AIR,28,HUFF,huff,hʌf,S,,Medium
+13 AIR,29,PUFF,puff,pʌf,S,,Medium
+13 AIR,30,FOO,foo,fu,S,blowing,Medium
+13 AIR,31,ZZZ,zzz,z,S,sleepy buzz,Medium
+13 AIR,32,YAWN,yawn,ha . ʌ,SS,fake yawn,Low
+14 NUMS,1,0,zero,zi . ro,SU,,Medium
+14 NUMS,2,1,one,wʌn,S,,Low
+14 NUMS,3,2,two,tu,S,,Medium
+14 NUMS,4,3,three,θri,S,,Medium
+14 NUMS,5,4,four,fɔr,S,,Medium
+14 NUMS,6,5,five,faɪv,S,,Medium
+14 NUMS,7,6,six,sɪks,S,,High
+14 NUMS,8,7,seven,sɛ . vən,SU,,Medium
+14 NUMS,9,8,eight,et,S,,Medium
+14 NUMS,10,9,nine,naɪn,S,,Low
+14 NUMS,11,10,ten,tɛn,S,,Medium
+14 NUMS,12,11,eleven,ə . lɛ . vən,USU,,Medium
+14 NUMS,13,12,twelve,twɛlv,S,,Medium
+14 NUMS,14,20,twenty,twɛn . ti,SU,,Medium
+14 NUMS,15,100,hundred,hʌn . drəd,SU,,Medium
+14 NUMS,16,1K,thousand,θaʊ . zənd,SU,,Medium
+14 NUMS,17,1M,million,mɪl . jən,SU,,Low
+14 NUMS,18,PNT,point,pɔɪnt,S,,Medium
+14 NUMS,19,-,minus,maɪ . nəs,SU,,Medium
+14 NUMS,20,+,plus,plʌs,S,,Medium
+14 NUMS,21,X,times,taɪmz,S,,Medium
+14 NUMS,22,=,equals,i . kwəlz,SU,,Medium
+14 NUMS,23,1ST,first,fərst,S,,High
+14 NUMS,24,2ND,second,sɛ . kənd,SU,,Medium
+14 NUMS,25,3RD,third,θərd,S,,Medium
+14 NUMS,26,OH,oh,o,S,zero as 'oh',Low
+14 NUMS,27,BIT,bit,bɪt,S,,Medium
+14 NUMS,28,BYTE,byte,baɪt,S,,Medium
+14 NUMS,29,HEX,hex,hɛks,S,,High
+14 NUMS,30,RAZ,raz,raz,S,Russian count 'one',Medium
+14 NUMS,31,DVA,dva,dva,S,Russian 'two',High
+14 NUMS,32,TRI,tri,tri,S,Russian 'three',Medium
+15 TECH,1,SYS,sys,sɪs,S,system 1/2,Medium
+15 TECH,2,TEM,tem,təm,U,system 2/2,Medium
+15 TECH,3,POW,pow,paʊ,S,power 1/2,Medium
+15 TECH,4,ER,er,ər,U,power 2/2,Low
+15 TECH,5,ON,on,an,S,online 1/2,Low
+15 TECH,6,LINE,line,laɪn,U,online 2/2,Low
+15 TECH,7,ERR,er,ɛr,S,error 1/2,Low
+15 TECH,8,OR,ror,ər,U,error 2/2,Low
+15 TECH,9,DA,da,de,S,data 1/2,Medium
+15 TECH,10,TA,ta,tə,U,data 2/2,Medium
+15 TECH,11,SIG,sig,sɪg,S,signal 1/2,Medium
+15 TECH,12,NAL,nal,nəl,U,signal 2/2,Low
+15 TECH,13,RO,ro,ro,S,robot 1/2,Low
+15 TECH,14,BOT,bot,bat,U,robot 2/2,Medium
+15 TECH,15,HU,hu,hju,S,human 1/2,Low
+15 TECH,16,MAN,man,mən,U,human 2/2,Low
+15 TECH,17,COM,com,kəm,U,computer 1/3,Medium
+15 TECH,18,PU,pu,pju,S,computer 2/3,Medium
+15 TECH,19,TER,ter,tər,U,computer 3/3,Medium
+15 TECH,20,LO,lo,lo,S,loading 1/2,Low
+15 TECH,21,DING,ding,dɪŋ,U,loading 2/2,Medium
+15 TECH,22,RE,re,ri,U,reboot 1/2,Low
+15 TECH,23,BOOT,boot,but,S,reboot 2/2,Medium
+15 TECH,24,AC,ac,æk,S,access 1/2,Medium
+15 TECH,25,CESS,cess,sɛs,U,access 2/2,Medium
+15 TECH,26,DE,de,di,U,denied 1/2,Medium
+15 TECH,27,NIED,nied,naɪd,S,denied 2/2,Medium
+15 TECH,28,SCAN,scan,skæn,S,,High
+15 TECH,29,SYNC,sync,sɪŋk,S,,Medium
+15 TECH,30,BEEP,beep,bip,S,,Medium
+15 TECH,31,BOOP,boop,bup,S,,Medium
+15 TECH,32,GLCH,glitch,glɪtʃ,S,,Medium
+16 VOWL,1,BEE,ee (bee),i,S,close front,Low
+16 VOWL,2,BIT,ih (bit),ɪ,S,,Low
+16 VOWL,3,ETE,é (été),e,S,pure e,Low
+16 VOWL,4,BET,eh (bet),ɛ,S,,Low
+16 VOWL,5,BAT,a (bat),æ,S,,Low
+16 VOWL,6,PA,a (pa),a,S,front open a,Low
+16 VOWL,7,SPA,ah (spa),ɑ,S,back open a,Low
+16 VOWL,8,LOT,o (UK lot),ɒ,S,,Low
+16 VOWL,9,LAW,aw (law),ɔ,S,,Low
+16 VOWL,10,EAU,o (eau),o,S,pure o,Low
+16 VOWL,11,BOOK,oo (book),ʊ,S,,Low
+16 VOWL,12,BOO,oo (boo),u,S,,Low
+16 VOWL,13,SUSH,u (sushi),ɯ,S,Japanese unrounded u,Low
+16 VOWL,14,SYN,ы (сын),ɨ,S,Russian ы,Low
+16 VOWL,15,SOFA,a (sofa),ə,S,schwa,Low
+16 VOWL,16,CUP,u (cup),ʌ,S,,Low
+16 VOWL,17,TU,u (tu),y,S,French u,Low
+16 VOWL,18,PEU,eu (peu),ø,S,French closed eu,Low
+16 VOWL,19,NEUF,eu (neuf),œ,S,French open eu,Low
+16 VOWL,20,VIN,in (vin),ɛ̃,S,nasal,High
+16 VOWL,21,VENT,en (vent),ɑ̃,S,nasal,High
+16 VOWL,22,BON,on (bon),ɔ̃,S,nasal,High
+16 VOWL,23,UN,un (un),œ̃,S,nasal,High
+16 VOWL,24,EYE,eye,aɪ,S,diphthong,Low
+16 VOWL,25,NOW,ow (now),aʊ,S,diphthong,Low
+16 VOWL,26,BOY,oy (boy),ɔɪ,S,diphthong,Low
+16 VOWL,27,DAY,ay (day),eɪ,S,English gliding e,Low
+16 VOWL,28,GO,oh (go),oʊ,S,English gliding o,Low
+16 VOWL,29,HER,er (her),ɚ,S,r-coloured,Low
+16 VOWL,30,IAU,ee-ah-oo,i . a . u,SSS,full sweep,Low
+16 VOWL,31,UAI,oo-ah-ee,u . a . i,SSS,reverse sweep,Low
+16 VOWL,32,IU,ee-oo,i . u,SS,talk-box ee-oo,Low

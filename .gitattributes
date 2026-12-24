@@ -1,0 +1,2 @@
+# Keep files exactly as they are: the build compares source hashes
+* -text

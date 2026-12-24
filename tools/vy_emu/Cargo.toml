@@ -1,0 +1,25 @@
+# vy_card_drive: digikit's panel_drive (ElekLabs/digikit, AGPL-3.0-or-later) copied into Digivoice's own tree
+# (session 37, 2026-12-20) and given three more steps for the Voyce +Drive store tests: carddump, until, call.
+# It links digikit's emulator crates by path; nothing in external/ is edited. See CREDITS.md.
+[package]
+name = "vy-card-drive"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+publish = false
+
+[[bin]]
+name = "vy_card_drive"
+path = "src/main.rs"
+
+[dependencies]
+elektron-native-boot = { path = "../../external/digikit/packages/emulator/boot" }
+emmc-card = { path = "../../external/digikit/packages/emulator/card" }
+serde_json = "1"
+
+[workspace]
+
+[profile.release]
+opt-level = 3
+debug = false
+incremental = false

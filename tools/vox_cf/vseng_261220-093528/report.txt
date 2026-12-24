@@ -1,0 +1,9 @@
+Load test singers (singtest), 2026-12-20 09:35
+L1 code 5,220 B at 0x2ddc00; data 0x2df0c0..0x2eb340 (48,064 B of it the voices); L1 region ends 0x2ec000: 3,264 B spare; L2: nothing
+  STATE 0x2df0c0, HEAD 0x2df200, P 0x2df300, MIX 0x2df5c0, OUTZ 0x2df680, VS 0x2df740, END 0x2eb340
+  branches: 77 PC-relative (jumps, calls, loop ends) all inside their own object, 2 absolute all on instruction starts (or the two stock return sites)
+  static: 870 instructions at selas's widths
+  static: 6 loop(s), last 11 instructions 48-bit
+  static: the whole L1 source: D11 D12 D13 D16 D17 D18 D19 clean
+section 7: 836,956 -> 843,296 B (limit 1,048,575); walks complete
+PASS
