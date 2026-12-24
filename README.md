@@ -2,9 +2,9 @@
 
 **A singing voice machine for the Elektron Digitone II, running on OS 1.11.**
 
-Voyce appears in MACHINE SEL next to the stock machines. You play notes, pick a voice and a syllable, and it sings: one scat singer, a bass, or a choir of up to 20 singers a note. It is a synthesizer rather than a sample player. It takes short recordings of real singers apart into single vocal-cord pulses and rebuilds them at any pitch, so the mouth keeps its shape when the note moves.
+Voyce appears in MACHINE SEL next to the stock machines. You play notes, pick a voice and a syllable, and it sings: one scat singer, a bass, or a choir of up to 20 singers a note. It takes short recordings of real singers apart into single vocal-cord pulses and rebuilds them at any pitch, so the mouth keeps its shape when the note moves.
 
-It is built on **[dnfw](https://github.com/angellinares/dn2_firmware_explore)** by Angel Linares and contributors, and includes seven of dnfw's mods.
+It is built on **[dnfw](https://github.com/angellinares/dn2_firmware_explore)** by Angel Linares and contributors, and includes seven of dnfw's mods, selected just because I like them, and Waverider gave me an example of how to build a new machine slot.
 
 > **This repository has no firmware in it.** Digitone II and its OS belong to Elektron. Here you get Voyce's code, its sounds, and the steps to build it from your own copy of OS 1.11.
 > Voyce is not made, supported or endorsed by Elektron. Installing modified firmware is at your own risk. Read [Installing](docs/installing.md) first, including the way back.
