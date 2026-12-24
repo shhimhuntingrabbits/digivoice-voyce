@@ -148,7 +148,7 @@ Check yours, with your own file name:
 (Get-FileHash firmware\builds\YOUR_BUILD.syx).Hash
 ```
 
-The read-only look build was rebuilt the same way and also matched byte for byte. The four part builds use the same script and files, but their rebuilds have not been compared yet. These are the fingerprints of the originals:
+The look build and the four sound installers were rebuilt the same way, and all five also matched byte for byte. Their fingerprints are:
 
 | Build | SHA-256 |
 |---|---|
